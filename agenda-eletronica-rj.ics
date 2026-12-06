@@ -798,16 +798,4 @@ DESCRIPTION:Compra de ingressos: https://www.ingresse.com/boma-presents-daw
  rj/
 URL:https://www.ingresse.com/boma-presents-dawn-patrol-w-maz-antdot/
 END:VEVENT
-BEGIN:VEVENT
-UID:2597dd97268947db1a0a96b7@agendaeletronica-rj
-DTSTAMP:20261202T043616Z
-LAST-MODIFIED:20261202T043616Z
-DTSTART:20261206T020000Z
-SUMMARY:Dogma Gui Boratto
-LOCATION:D-Edge Rio\, Rio de Janeiro
-DESCRIPTION:Mais informações: https://melhoresfestasdorio.com.br/evento/d
- ogma-gui-boratto/\nAgenda de origem: https://melhoresfestasdorio.com.br/el
- etronico/
-URL:https://melhoresfestasdorio.com.br/evento/dogma-gui-boratto/
-END:VEVENT
 END:VCALENDAR
