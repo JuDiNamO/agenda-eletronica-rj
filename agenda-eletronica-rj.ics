@@ -798,4 +798,111 @@ DESCRIPTION:Compra de ingressos: https://www.ingresse.com/boma-presents-daw
  rj/
 URL:https://www.ingresse.com/boma-presents-dawn-patrol-w-maz-antdot/
 END:VEVENT
+BEGIN:VEVENT
+UID:a7f1ecf0230d346d6c129607@agendaeletronica-rj
+DTSTAMP:20261209T223142Z
+LAST-MODIFIED:20261209T223142Z
+DTSTART:20261219T020000Z
+SUMMARY:In da Club Victor Ruiz
+LOCATION:D-Edge\, Rio de Janeiro
+DESCRIPTION:Mais informações: https://melhoresfestasdorio.com.br/evento/i
+ n-da-club/\nAgenda de origem: https://melhoresfestasdorio.com.br/eletronic
+ o/
+URL:https://melhoresfestasdorio.com.br/evento/in-da-club/
+END:VEVENT
+BEGIN:VEVENT
+UID:0bf804168b9809c1523ac1c7@agendaeletronica-rj
+DTSTAMP:20261209T223142Z
+LAST-MODIFIED:20261209T223142Z
+DTSTART:20261227T020000Z
+SUMMARY:Patrice Baumel na D-Edge
+LOCATION:D-Edge\, Rio de Janeiro
+DESCRIPTION:Mais informações: https://melhoresfestasdorio.com.br/evento/p
+ atrice-baumel/\nAgenda de origem: https://melhoresfestasdorio.com.br/eletr
+ onico/
+URL:https://melhoresfestasdorio.com.br/evento/patrice-baumel/
+END:VEVENT
+BEGIN:VEVENT
+UID:eb2afc58cf9a4056ea26f6d1@agendaeletronica-rj
+DTSTAMP:20261209T223142Z
+LAST-MODIFIED:20261209T223142Z
+DTSTART:20270103T020000Z
+SUMMARY:Simo Not Simon na D-Edge
+LOCATION:D-Edge\, Rio de Janeiro
+DESCRIPTION:Mais informações: https://melhoresfestasdorio.com.br/evento/s
+ imo-not-simon/\nAgenda de origem: https://melhoresfestasdorio.com.br/eletr
+ onico/
+URL:https://melhoresfestasdorio.com.br/evento/simo-not-simon/
+END:VEVENT
+BEGIN:VEVENT
+UID:2ce88c8ba34e6a4bbedc7de3@agendaeletronica-rj
+DTSTAMP:20261209T223142Z
+LAST-MODIFIED:20261209T223142Z
+DTSTART:20270109T010000Z
+SUMMARY:Tree House
+LOCATION:Rio de Janeiro
+DESCRIPTION:Mais informações: https://melhoresfestasdorio.com.br/evento/t
+ ree-house/\nAgenda de origem: https://melhoresfestasdorio.com.br/eletronic
+ o/
+URL:https://melhoresfestasdorio.com.br/evento/tree-house/
+END:VEVENT
+BEGIN:VEVENT
+UID:be63138e17ef3e949ecaaedd@agendaeletronica-rj
+DTSTAMP:20261209T223142Z
+LAST-MODIFIED:20261209T223142Z
+DTSTART:20270109T020000Z
+SUMMARY:Casa Bonita Viot & Brisotti
+LOCATION:D-Edge\, Rio de Janeiro
+DESCRIPTION:Mais informações: https://melhoresfestasdorio.com.br/evento/c
+ asa-bonita/\nAgenda de origem: https://melhoresfestasdorio.com.br/eletroni
+ co/
+URL:https://melhoresfestasdorio.com.br/evento/casa-bonita/
+END:VEVENT
+BEGIN:VEVENT
+UID:9d706cebff65da7b91d3ade9@agendaeletronica-rj
+DTSTAMP:20261209T223142Z
+LAST-MODIFIED:20261209T223142Z
+DTSTART:20270110T020000Z
+SUMMARY:Balance Brazil
+LOCATION:D-Edge\, Rio de Janeiro
+DESCRIPTION:Mais informações: https://melhoresfestasdorio.com.br/evento/b
+ alance-brazil/\nAgenda de origem: https://melhoresfestasdorio.com.br/eletr
+ onico/
+URL:https://melhoresfestasdorio.com.br/evento/balance-brazil/
+END:VEVENT
+BEGIN:VEVENT
+UID:1aeb22d22203e49aa4627550@agendaeletronica-rj
+DTSTAMP:20261209T223142Z
+LAST-MODIFIED:20261209T223142Z
+DTSTART:20270116T160000Z
+SUMMARY:Templo | Amê Live
+LOCATION:Estrada Das Furnas próximo ao 2711\, Itanhangá \, Rio de Janeiro
+DESCRIPTION:Mais informações: https://melhoresfestasdorio.com.br/evento/t
+ emplo-7/\nAgenda de origem: https://melhoresfestasdorio.com.br/eletronico/
+URL:https://melhoresfestasdorio.com.br/evento/templo-7/
+END:VEVENT
+BEGIN:VEVENT
+UID:b54de18f2c5f28b330c73879@agendaeletronica-rj
+DTSTAMP:20261209T223142Z
+LAST-MODIFIED:20261209T223142Z
+DTSTART:20270124T020000Z
+SUMMARY:Shade Open Bar
+LOCATION:D-Edge\, Rio de Janeiro
+DESCRIPTION:Mais informações: https://melhoresfestasdorio.com.br/evento/s
+ hade-open-bar/\nAgenda de origem: https://melhoresfestasdorio.com.br/eletr
+ onico/
+URL:https://melhoresfestasdorio.com.br/evento/shade-open-bar/
+END:VEVENT
+BEGIN:VEVENT
+UID:7ef0b76e9ffb7d178130e5fc@agendaeletronica-rj
+DTSTAMP:20261209T223142Z
+LAST-MODIFIED:20261209T223142Z
+DTSTART:20270208T010000Z
+SUMMARY:Mouv Open Bar Carnaval
+LOCATION:Edifício Touring
+DESCRIPTION:Mais informações: https://melhoresfestasdorio.com.br/evento/m
+ ouv-open-bar/\nAgenda de origem: https://melhoresfestasdorio.com.br/eletro
+ nico/
+URL:https://melhoresfestasdorio.com.br/evento/mouv-open-bar/
+END:VEVENT
 END:VCALENDAR
