@@ -423,17 +423,6 @@ DESCRIPTION:Mais informações: https://melhoresfestasdorio.com.br/evento/s
 URL:https://melhoresfestasdorio.com.br/evento/sol-da-meia-noite/
 END:VEVENT
 BEGIN:VEVENT
-UID:415e0d7861cd03a693a19c1d@agendaeletronica-rj
-DTSTAMP:20261114T141426Z
-LAST-MODIFIED:20261114T141426Z
-DTSTART:20261212T020000Z
-SUMMARY:Giu na D-Edge Rio
-LOCATION:D-Edge Rio de Janeiro
-DESCRIPTION:Mais informações: https://melhoresfestasdorio.com.br/evento/g
- iu/\nAgenda de origem: https://melhoresfestasdorio.com.br/eletronico/
-URL:https://melhoresfestasdorio.com.br/evento/giu/
-END:VEVENT
-BEGIN:VEVENT
 UID:84ea2b5693a20ac75507a9b8@agendaeletronica-rj
 DTSTAMP:20261114T141426Z
 LAST-MODIFIED:20261114T141426Z
@@ -701,18 +690,6 @@ DESCRIPTION:Mais informações: https://melhoresfestasdorio.com.br/evento/c
  arnarara/\nAgenda de origem: https://melhoresfestasdorio.com.br/eletronico
  /
 URL:https://melhoresfestasdorio.com.br/evento/carnarara/
-END:VEVENT
-BEGIN:VEVENT
-UID:6ad01bb58c0de26ce12feb1f@agendaeletronica-rj
-DTSTAMP:20261126T174555Z
-LAST-MODIFIED:20261126T174555Z
-DTSTART:20261212T020000Z
-SUMMARY:D-EDGE Rio | GIU Sounds Cool
-LOCATION:D-EDGE Rio\, Rio de Janeiro-RJ
-DESCRIPTION:Compra de ingressos: https://www.ingresse.com/d-edge-rio-aprese
- nta-giu-sounds-cool/\nAgenda de origem: https://agendaeletronica.com.br/rj
- /
-URL:https://www.ingresse.com/d-edge-rio-apresenta-giu-sounds-cool/
 END:VEVENT
 BEGIN:VEVENT
 UID:61f80ecd5b995642300256c6@agendaeletronica-rj
