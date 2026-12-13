@@ -331,17 +331,6 @@ DESCRIPTION:Mais informações: https://melhoresfestasdorio.com.br/evento/r
 URL:https://melhoresfestasdorio.com.br/evento/rave-the-world-alok/
 END:VEVENT
 BEGIN:VEVENT
-UID:e0345d9a14c452b573670346@agendaeletronica-rj
-DTSTAMP:20261025T123648Z
-LAST-MODIFIED:20261025T123648Z
-DTSTART:20261213T020000Z
-SUMMARY:Tropicalle | Summer Opening | Silk Búzios Silk Rooftop
-LOCATION:Armação dos Búzios-RJ
-DESCRIPTION:Compra de ingressos: https://www.ingresse.com/tropicalle-summer
- opening/\nAgenda de origem: https://agendaeletronica.com.br/rj/
-URL:https://www.ingresse.com/tropicalle-summeropening/
-END:VEVENT
-BEGIN:VEVENT
 UID:d294251fa1c789a5ac647f73@agendaeletronica-rj
 DTSTAMP:20261025T123648Z
 LAST-MODIFIED:20261025T123648Z
@@ -421,30 +410,6 @@ DESCRIPTION:Mais informações: https://melhoresfestasdorio.com.br/evento/s
  ol-da-meia-noite/\nAgenda de origem: https://melhoresfestasdorio.com.br/el
  etronico/
 URL:https://melhoresfestasdorio.com.br/evento/sol-da-meia-noite/
-END:VEVENT
-BEGIN:VEVENT
-UID:84ea2b5693a20ac75507a9b8@agendaeletronica-rj
-DTSTAMP:20261114T141426Z
-LAST-MODIFIED:20261114T141426Z
-DTSTART:20261213T000000Z
-SUMMARY:Festa do Pato com Laranja
-LOCATION:Rio de Janeiro
-DESCRIPTION:Mais informações: https://melhoresfestasdorio.com.br/evento/p
- ato-com-laranja/\nAgenda de origem: https://melhoresfestasdorio.com.br/ele
- tronico/
-URL:https://melhoresfestasdorio.com.br/evento/pato-com-laranja/
-END:VEVENT
-BEGIN:VEVENT
-UID:22213ddf1bf0ce1e2b707ce9@agendaeletronica-rj
-DTSTAMP:20261114T141426Z
-LAST-MODIFIED:20261114T141426Z
-DTSTART:20261213T020000Z
-SUMMARY:Innersounds na D-Edge Rio
-LOCATION:D-Edge Rio de Janeiro
-DESCRIPTION:Mais informações: https://melhoresfestasdorio.com.br/evento/i
- nnersounds-2/\nAgenda de origem: https://melhoresfestasdorio.com.br/eletro
- nico/
-URL:https://melhoresfestasdorio.com.br/evento/innersounds-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:c889206dca97c34929dd8850@agendaeletronica-rj
