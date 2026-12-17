@@ -847,4 +847,15 @@ DESCRIPTION:Mais informações: https://melhoresfestasdorio.com.br/evento/m
  nico/
 URL:https://melhoresfestasdorio.com.br/evento/mouv-open-bar/
 END:VEVENT
+BEGIN:VEVENT
+UID:25d29cc186dda302938535dd@agendaeletronica-rj
+DTSTAMP:20261217T142630Z
+LAST-MODIFIED:20261217T142630Z
+DTSTART:20270130T020000Z
+SUMMARY:Blazy na D-Edge Rio
+LOCATION:D-Edge Rio\, Rio de Janeiro
+DESCRIPTION:Mais informações: https://melhoresfestasdorio.com.br/evento/b
+ lazy/\nAgenda de origem: https://melhoresfestasdorio.com.br/eletronico/
+URL:https://melhoresfestasdorio.com.br/evento/blazy/
+END:VEVENT
 END:VCALENDAR
