@@ -811,4 +811,79 @@ DESCRIPTION:Mais informações: https://melhoresfestasdorio.com.br/evento/b
  lazy/\nAgenda de origem: https://melhoresfestasdorio.com.br/eletronico/
 URL:https://melhoresfestasdorio.com.br/evento/blazy/
 END:VEVENT
+BEGIN:VEVENT
+UID:63971818dd67dd737e0eb330@agendaeletronica-rj
+DTSTAMP:20261221T165609Z
+LAST-MODIFIED:20261221T165609Z
+DTSTART:20270206T000000Z
+SUMMARY:Camarote Alma Rio 05/02
+LOCATION:Marquês de Sapucaí\, Rio de Janeiro
+DESCRIPTION:Mais informações: https://melhoresfestasdorio.com.br/evento/c
+ amarote-alma-rio/\nAgenda de origem: https://melhoresfestasdorio.com.br/el
+ etronico/
+URL:https://melhoresfestasdorio.com.br/evento/camarote-alma-rio/
+END:VEVENT
+BEGIN:VEVENT
+UID:6962e850ecc97da75033354c@agendaeletronica-rj
+DTSTAMP:20261221T165609Z
+LAST-MODIFIED:20261221T165609Z
+DTSTART:20270207T000000Z
+SUMMARY:Camarote Alma Rio 06/02
+LOCATION:Marquês de Sapucaí\, Rio de Janeiro
+DESCRIPTION:Mais informações: https://melhoresfestasdorio.com.br/evento/c
+ amarote-alma-rio-06-02/\nAgenda de origem: https://melhoresfestasdorio.com
+ .br/eletronico/
+URL:https://melhoresfestasdorio.com.br/evento/camarote-alma-rio-06-02/
+END:VEVENT
+BEGIN:VEVENT
+UID:6ee890f9891f00e3fd5be000@agendaeletronica-rj
+DTSTAMP:20261221T165609Z
+LAST-MODIFIED:20261221T165609Z
+DTSTART:20270208T000000Z
+SUMMARY:Camarote Alma Rio Peggy Gou
+LOCATION:Marquês de Sapucaí\, Rio de Janeiro
+DESCRIPTION:Mais informações: https://melhoresfestasdorio.com.br/evento/c
+ amarote-alma-rio-07-02/\nAgenda de origem: https://melhoresfestasdorio.com
+ .br/eletronico/
+URL:https://melhoresfestasdorio.com.br/evento/camarote-alma-rio-07-02/
+END:VEVENT
+BEGIN:VEVENT
+UID:25a598bb494a8dafcf4929b7@agendaeletronica-rj
+DTSTAMP:20261221T165609Z
+LAST-MODIFIED:20261221T165609Z
+DTSTART:20270209T000000Z
+SUMMARY:Camarote Alma Rio Vintage Culture & Mau P
+LOCATION:Marquês de Sapucaí\, Rio de Janeiro
+DESCRIPTION:Mais informações: https://melhoresfestasdorio.com.br/evento/c
+ amarote-alma-rio-vintage-culture-mau-p/\nAgenda de origem: https://melhore
+ sfestasdorio.com.br/eletronico/
+URL:https://melhoresfestasdorio.com.br/evento/camarote-alma-rio-vintage-cul
+ ture-mau-p/
+END:VEVENT
+BEGIN:VEVENT
+UID:fb6adefb9f9f22d6add761c2@agendaeletronica-rj
+DTSTAMP:20261221T165609Z
+LAST-MODIFIED:20261221T165609Z
+DTSTART:20270210T000000Z
+SUMMARY:Camarote Alma Rio Mochakk & Luciano
+LOCATION:Marquês de Sapucaí\, Rio de Janeiro
+DESCRIPTION:Mais informações: https://melhoresfestasdorio.com.br/evento/c
+ amarote-alma-rio-mochakk-luciano/\nAgenda de origem: https://melhoresfesta
+ sdorio.com.br/eletronico/
+URL:https://melhoresfestasdorio.com.br/evento/camarote-alma-rio-mochakk-luc
+ iano/
+END:VEVENT
+BEGIN:VEVENT
+UID:f3d36c9315843926732749ba@agendaeletronica-rj
+DTSTAMP:20261221T165609Z
+LAST-MODIFIED:20261221T165609Z
+DTSTART:20270214T000000Z
+SUMMARY:Camarote Alma Rio Campeãs Frank Rizardo
+LOCATION:Marquês de Sapucaí\, Rio de Janeiro
+DESCRIPTION:Mais informações: https://melhoresfestasdorio.com.br/evento/c
+ amarote-alma-rio-campeas-frank-rizardo/\nAgenda de origem: https://melhore
+ sfestasdorio.com.br/eletronico/
+URL:https://melhoresfestasdorio.com.br/evento/camarote-alma-rio-campeas-fra
+ nk-rizardo/
+END:VEVENT
 END:VCALENDAR
