@@ -6,39 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:Agenda Eletrônica RJ — festas e ingressos
 X-WR-TIMEZONE:America/Sao_Paulo
 BEGIN:VEVENT
-UID:ab9de6bba5ef0165f8677d0e@agendaeletronica-rj
-DTSTAMP:20261012T164716Z
-LAST-MODIFIED:20261012T164716Z
-DTSTART:20261230T020000Z
-SUMMARY:Semana de Réveillon Silk Búzios 2027 — Aurora
-LOCATION:Silk Beach Club\, Armação dos Búzios-RJ
-DESCRIPTION:Compra de ingressos: https://www.ingresse.com/reveillon-silk-au
- rora-2027/\nAgenda de origem: https://agendaeletronica.com.br/rj/
-URL:https://www.ingresse.com/reveillon-silk-aurora-2027/
-END:VEVENT
-BEGIN:VEVENT
-UID:6bb1db28b8fe081a2c51729d@agendaeletronica-rj
-DTSTAMP:20261013T163222Z
-LAST-MODIFIED:20261013T163222Z
-DTSTART:20261230T010000Z
-SUMMARY:Some com ARTBAT
-LOCATION:Jardins do MAM
-DESCRIPTION:Mais informações: https://melhoresfestasdorio.com.br/evento/s
- ome-rj/\nAgenda de origem: https://melhoresfestasdorio.com.br/eletronico/
-URL:https://melhoresfestasdorio.com.br/evento/some-rj/
-END:VEVENT
-BEGIN:VEVENT
-UID:43e8ec6df7999bb4d84052d9@agendaeletronica-rj
-DTSTAMP:20261013T163222Z
-LAST-MODIFIED:20261013T163222Z
-DTSTART:20261230T020000Z
-SUMMARY:Cat Dealers :: Privilege Búzios
-LOCATION:Privilege Búzios
-DESCRIPTION:Mais informações: https://melhoresfestasdorio.com.br/evento/c
- at/\nAgenda de origem: https://melhoresfestasdorio.com.br/eletronico/
-URL:https://melhoresfestasdorio.com.br/evento/cat/
-END:VEVENT
-BEGIN:VEVENT
 UID:65583ae399726ce089035be0@agendaeletronica-rj
 DTSTAMP:20261013T163222Z
 LAST-MODIFIED:20261013T163222Z
