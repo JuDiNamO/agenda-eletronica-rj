@@ -6,19 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:Agenda Eletrônica RJ — festas e ingressos
 X-WR-TIMEZONE:America/Sao_Paulo
 BEGIN:VEVENT
-UID:65583ae399726ce089035be0@agendaeletronica-rj
-DTSTAMP:20261013T163222Z
-LAST-MODIFIED:20261013T163222Z
-DTSTART:20261231T020000Z
-SUMMARY:Pré Réveillon :: Privilege Búzios
-LOCATION:Privilege Búzios
-DESCRIPTION:Mais informações: https://melhoresfestasdorio.com.br/evento/p
- re-reveillon-privilege-buzios/\nAgenda de origem: https://melhoresfestasdo
- rio.com.br/eletronico/
-URL:https://melhoresfestasdorio.com.br/evento/pre-reveillon-privilege-buzio
- s/
-END:VEVENT
-BEGIN:VEVENT
 UID:8a51be53fe0fa5260d2f8eb9@agendaeletronica-rj
 DTSTAMP:20261013T163222Z
 LAST-MODIFIED:20261013T163222Z
@@ -218,18 +205,6 @@ DESCRIPTION:Mais informações: https://melhoresfestasdorio.com.br/evento/p
 URL:https://melhoresfestasdorio.com.br/evento/posh/
 END:VEVENT
 BEGIN:VEVENT
-UID:b751493ce5f978d0e13c4f71@agendaeletronica-rj
-DTSTAMP:20261022T130107Z
-LAST-MODIFIED:20261022T130107Z
-DTSTART:20261231T000000Z
-SUMMARY:Rave The World Alok
-LOCATION:Museu do Amanhã
-DESCRIPTION:Mais informações: https://melhoresfestasdorio.com.br/evento/r
- ave-the-world-alok/\nAgenda de origem: https://melhoresfestasdorio.com.br/
- eletronico/
-URL:https://melhoresfestasdorio.com.br/evento/rave-the-world-alok/
-END:VEVENT
-BEGIN:VEVENT
 UID:a0cb044107c509fdd06d6084@agendaeletronica-rj
 DTSTAMP:20261025T123648Z
 LAST-MODIFIED:20261025T123648Z
@@ -286,29 +261,6 @@ DESCRIPTION:Mais informações: https://melhoresfestasdorio.com.br/evento/s
  ol-da-meia-noite/\nAgenda de origem: https://melhoresfestasdorio.com.br/el
  etronico/
 URL:https://melhoresfestasdorio.com.br/evento/sol-da-meia-noite/
-END:VEVENT
-BEGIN:VEVENT
-UID:c889206dca97c34929dd8850@agendaeletronica-rj
-DTSTAMP:20261114T141426Z
-LAST-MODIFIED:20261114T141426Z
-DTSTART:20261230T180000Z
-SUMMARY:Templo Passaportes 30.12 a 28.02
-LOCATION:Itanhangá \, Rio de Janeiro
-DESCRIPTION:Mais informações: https://melhoresfestasdorio.com.br/evento/t
- emplo-passaportes/\nAgenda de origem: https://melhoresfestasdorio.com.br/e
- letronico/
-URL:https://melhoresfestasdorio.com.br/evento/templo-passaportes/
-END:VEVENT
-BEGIN:VEVENT
-UID:b8160056765974a295ce28ab@agendaeletronica-rj
-DTSTAMP:20261114T141426Z
-LAST-MODIFIED:20261114T141426Z
-DTSTART:20261230T180000Z
-SUMMARY:Templo | Mita Gami + Rafael
-LOCATION:Itanhangá \, Rio de Janeiro
-DESCRIPTION:Mais informações: https://melhoresfestasdorio.com.br/evento/t
- emplo/\nAgenda de origem: https://melhoresfestasdorio.com.br/eletronico/
-URL:https://melhoresfestasdorio.com.br/evento/templo/
 END:VEVENT
 BEGIN:VEVENT
 UID:8414b82d39c7675e75275a1e@agendaeletronica-rj
@@ -472,18 +424,6 @@ DESCRIPTION:Mais informações: https://melhoresfestasdorio.com.br/evento/d
  awn-patrol/\nAgenda de origem: https://melhoresfestasdorio.com.br/eletroni
  co/
 URL:https://melhoresfestasdorio.com.br/evento/dawn-patrol/
-END:VEVENT
-BEGIN:VEVENT
-UID:0a3fa64b2b1f0f917a81e510@agendaeletronica-rj
-DTSTAMP:20261117T165548Z
-LAST-MODIFIED:20261117T165548Z
-DTSTART:20261231T010000Z
-SUMMARY:Transcend no Morro da Urca
-LOCATION:Morro da Urca
-DESCRIPTION:Mais informações: https://melhoresfestasdorio.com.br/evento/t
- ranscend/\nAgenda de origem: https://melhoresfestasdorio.com.br/eletronico
- /
-URL:https://melhoresfestasdorio.com.br/evento/transcend/
 END:VEVENT
 BEGIN:VEVENT
 UID:15967aa25a20297c745ae2f4@agendaeletronica-rj
@@ -761,5 +701,126 @@ DESCRIPTION:Mais informações: https://melhoresfestasdorio.com.br/evento/c
  sfestasdorio.com.br/eletronico/
 URL:https://melhoresfestasdorio.com.br/evento/camarote-alma-rio-campeas-fra
  nk-rizardo/
+END:VEVENT
+BEGIN:VEVENT
+UID:efb97e36a1c9e1981929e137@agendaeletronica-rj
+DTSTAMP:20261231T152344Z
+LAST-MODIFIED:20261231T152344Z
+DTSTART:20270103T020000Z
+SUMMARY:D-EDGE Rio | Simo & Leo
+LOCATION:D-EDGE Rio\, Rio de Janeiro-RJ
+DESCRIPTION:Compra de ingressos: https://www.blueticket.com.br/evento/42594
+ \nAgenda de origem: https://agendaeletronica.com.br/rj/
+URL:https://www.blueticket.com.br/evento/42594
+END:VEVENT
+BEGIN:VEVENT
+UID:1d91cb5879a265ec6287ac57@agendaeletronica-rj
+DTSTAMP:20261231T152344Z
+LAST-MODIFIED:20261231T152344Z
+DTSTART:20270109T020000Z
+SUMMARY:D-EDGE Rio | Casa Bonita com Viot e Brisotti
+LOCATION:D-EDGE Rio\, Rio de Janeiro-RJ
+DESCRIPTION:Compra de ingressos: https://www.blueticket.com.br/evento/42596
+ \nAgenda de origem: https://agendaeletronica.com.br/rj/
+URL:https://www.blueticket.com.br/evento/42596
+END:VEVENT
+BEGIN:VEVENT
+UID:c09052dbabb5174bdd918894@agendaeletronica-rj
+DTSTAMP:20261231T152344Z
+LAST-MODIFIED:20261231T152344Z
+DTSTART:20270110T020000Z
+SUMMARY:D-EDGE Rio | Balance Rio com Emi Galvan
+LOCATION:D-EDGE Rio\, Rio de Janeiro-RJ
+DESCRIPTION:Compra de ingressos: https://www.blueticket.com.br/evento/42597
+ \nAgenda de origem: https://agendaeletronica.com.br/rj/
+URL:https://www.blueticket.com.br/evento/42597
+END:VEVENT
+BEGIN:VEVENT
+UID:c518f73d9f34963ddb9a3a6c@agendaeletronica-rj
+DTSTAMP:20261231T152344Z
+LAST-MODIFIED:20261231T152344Z
+DTSTART:20270110T020000Z
+SUMMARY:Privilège Búzios | Departamento e Sarah Stenzel
+LOCATION:Privilège Búzios\, Armação dos Búzios-RJ
+DESCRIPTION:Compra de ingressos: https://www.ingresse.com/departamento-no-p
+ rivilege-buzios/\nAgenda de origem: https://agendaeletronica.com.br/rj/
+URL:https://www.ingresse.com/departamento-no-privilege-buzios/
+END:VEVENT
+BEGIN:VEVENT
+UID:6468b0a77960084bcf2a3934@agendaeletronica-rj
+DTSTAMP:20261231T152344Z
+LAST-MODIFIED:20261231T152344Z
+DTSTART:20270116T020000Z
+SUMMARY:D-EDGE Rio | Chinonegro
+LOCATION:D-EDGE Rio\, Rio de Janeiro-RJ
+DESCRIPTION:Compra de ingressos: https://www.blueticket.com.br/evento/42598
+ \nAgenda de origem: https://agendaeletronica.com.br/rj/
+URL:https://www.blueticket.com.br/evento/42598
+END:VEVENT
+BEGIN:VEVENT
+UID:acadcfc19891c386bcc464fc@agendaeletronica-rj
+DTSTAMP:20261231T152344Z
+LAST-MODIFIED:20261231T152344Z
+DTSTART:20270117T020000Z
+SUMMARY:Antdot no Privilège Búzios
+LOCATION:Privilège Búzios\, Armação dos Búzios-RJ
+DESCRIPTION:Compra de ingressos: https://ingresse.com/antdot-no-privilege-b
+ uzios/\nAgenda de origem: https://agendaeletronica.com.br/rj/
+URL:https://ingresse.com/antdot-no-privilege-buzios/
+END:VEVENT
+BEGIN:VEVENT
+UID:26def6e70651d6dfa9aa9e9d@agendaeletronica-rj
+DTSTAMP:20261231T152344Z
+LAST-MODIFIED:20261231T152344Z
+DTSTART:20270117T020000Z
+SUMMARY:D-EDGE Rio | OSGÊMEOS + Quebra Coco
+LOCATION:D-EDGE Rio\, Rio de Janeiro-RJ
+DESCRIPTION:Compra de ingressos: https://www.blueticket.com.br/evento/42599
+ \nAgenda de origem: https://agendaeletronica.com.br/rj/
+URL:https://www.blueticket.com.br/evento/42599
+END:VEVENT
+BEGIN:VEVENT
+UID:0fde42b266bf5958f524f6db@agendaeletronica-rj
+DTSTAMP:20261231T152344Z
+LAST-MODIFIED:20261231T152344Z
+DTSTART:20270123T020000Z
+SUMMARY:D-EDGE Rio | Ratier & Friends com Radio Slave
+LOCATION:D-EDGE Rio\, Rio de Janeiro-RJ
+DESCRIPTION:Compra de ingressos: https://www.blueticket.com.br/evento/42600
+ \nAgenda de origem: https://agendaeletronica.com.br/rj/
+URL:https://www.blueticket.com.br/evento/42600
+END:VEVENT
+BEGIN:VEVENT
+UID:619fb0b1bdf21886bfd5fead@agendaeletronica-rj
+DTSTAMP:20261231T152344Z
+LAST-MODIFIED:20261231T152344Z
+DTSTART:20270130T020000Z
+SUMMARY:D-EDGE Rio | Blazy
+LOCATION:D-EDGE Rio\, Rio de Janeiro-RJ
+DESCRIPTION:Compra de ingressos: https://www.blueticket.com.br/evento/42601
+ \nAgenda de origem: https://agendaeletronica.com.br/rj/
+URL:https://www.blueticket.com.br/evento/42601
+END:VEVENT
+BEGIN:VEVENT
+UID:4f55f3a986962922e0edeaac@agendaeletronica-rj
+DTSTAMP:20261231T152344Z
+LAST-MODIFIED:20261231T152344Z
+DTSTART:20270131T020000Z
+SUMMARY:D-EDGE Rio | EPIC by DJ Meme
+LOCATION:D-EDGE Rio\, Rio de Janeiro-RJ
+DESCRIPTION:Compra de ingressos: https://www.blueticket.com.br/evento/42602
+ \nAgenda de origem: https://agendaeletronica.com.br/rj/
+URL:https://www.blueticket.com.br/evento/42602
+END:VEVENT
+BEGIN:VEVENT
+UID:3b536a0aa57bbc9fe1ff4bfc@agendaeletronica-rj
+DTSTAMP:20261231T152344Z
+LAST-MODIFIED:20261231T152344Z
+DTSTART:20270306T170000Z
+SUMMARY:Keinemusik Brasil 2027 Axia Marina da Glória
+LOCATION:Rio de Janeiro-RJ
+DESCRIPTION:Compra de ingressos: https://ingresse.com/keinemusik/\nAgenda d
+ e origem: https://agendaeletronica.com.br/rj/
+URL:https://ingresse.com/keinemusik/
 END:VEVENT
 END:VCALENDAR
